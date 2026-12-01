@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "WPS/zhishi（金山知识库）云端知识库 CLI：支持知识库列表/详情、文件树浏览、智能问答（RAG）、分享链接、创建关闭与文件 CRUD、导入上传与格式转换。通过 kwiki-cli 命令行工具管理你的云端知识库。"
+}
